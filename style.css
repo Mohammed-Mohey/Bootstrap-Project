@@ -1,0 +1,131 @@
+
+:root {
+    /* Bootstrap Override Variables */
+    --bs-primary: #E88323;
+    /* Brand Orange */
+    --bs-primary-rgb: 232, 131, 35;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-body-bg: #FFFFFF;
+    --bs-border-color: #e9ecef;
+}
+
+/* 
+ * Custom styles only for things Bootstrap utilities can't easily do 
+ * (Background images, specific complex overlays, fixed heights)
+ */
+
+body {
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Button Overrides to ensure Orange is always applied */
+.btn-primary {
+    --bs-btn-bg: #E88323;
+    --bs-btn-border-color: #E88323;
+    --bs-btn-hover-bg: #d17015;
+    --bs-btn-hover-border-color: #c56811;
+    --bs-btn-active-bg: #c56811;
+    --bs-btn-active-border-color: #b9600e;
+    --bs-btn-disabled-bg: #E88323;
+    --bs-btn-disabled-border-color: #E88323;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #E88323;
+    --bs-btn-border-color: #E88323;
+    --bs-btn-hover-bg: #E88323;
+    --bs-btn-hover-border-color: #E88323;
+    --bs-btn-active-bg: #E88323;
+    --bs-btn-active-border-color: #E88323;
+}
+
+.text-primary {
+    color: #E88323 !important;
+}
+
+/* Navbar Tweaks */
+.search-input {
+    width: 250px;
+    transition: width 0.3s ease;
+}
+
+.search-input:focus {
+    width: 300px;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('images/hero_summer.png');
+    background-size: cover;
+    background-position: center 20%;
+    min-height: 500px;
+    border-radius: 12px;
+    /* Or use .rounded-4 */
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 60%);
+}
+
+/* Category Card Zoom Effect */
+.category-card .card-img {
+    transition: transform 0.4s ease;
+    height: 100%;
+    object-fit: cover;
+}
+
+.category-card:hover .card-img {
+    transform: scale(1.05);
+}
+
+.category-overlay {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+/* Product Card Images */
+.product-img-container {
+    height: 250px;
+    background-color: #f8f9fa;
+    /* .bg-light */
+    position: relative;
+}
+
+.product-img {
+    max-height: 80%;
+    max-width: 90%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+/* Newsletter Custom Icon */
+.newsletter-bg {
+    background-color: #4A3318;
+}
+
+.newsletter-icon {
+    font-size: 15rem;
+    opacity: 0.1;
+    transform: rotate(-15deg);
+    right: 5%;
+    bottom: -20px;
+    pointer-events: none;
+}
+
+.form-control-transparent {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.form-control-transparent:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: none;
+}
+
+.form-control-transparent::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}

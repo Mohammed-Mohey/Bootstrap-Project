@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - We Are Community</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .timeline-img {
+            height: 300px;
+            object-fit: cover;
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .team-img {
+            height: 350px;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .cta-section {
+            background-color: #2D241E;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 sticky-top border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-dark d-flex align-items-center gap-2" href="index.html">
+                <i class="fa-solid fa-basket-shopping text-primary"></i> MoheyStore
+            </a>
+            <button class="navbar-toggler" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto ms-lg-4 gap-lg-3">
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="position-relative d-none d-lg-block">
+                        <input type="search" class="form-control bg-light border-0 search-input py-2 ps-3 pe-5"
+                            placeholder="Search...">
+                        <i
+                            class="fa-solid fa-magnifying-glass position-absolute text-secondary top-50 end-0 translate-middle-y me-3 small"></i>
+                    </div>
+                    <a href="cart.html" class="text-dark fs-5 position-relative icon-link">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cart-badge"
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
+                            style="font-size: 0.6rem; display: none;">0</span>
+                    </a>
+                    <a href="login.html"
+                        class="text-dark fs-5 bg-light rounded-circle p-2 d-flex align-items-center justify-content-center"
+                        style="width: 40px; height: 40px;"><i class="fa-regular fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container my-5 pt-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <span class="text-primary fw-bold text-uppercase small ls-1">About Us</span>
+                <h1 class="display-3 fw-bold lh-1 mt-2 mb-4">More Than Just a Store.<br>We Are <span
+                        class="text-primary">Community.</span></h1>
+                <p class="lead text-muted mb-4 opacity-75">We are dedicated to offering quality products for your home
+                    with a focus on sustainability and honest craftsmanship. Discover the difference today.</p>
+
+                <div class="d-flex gap-3 mb-5">
+                    <a href="about.html" class="btn btn-primary px-4 py-2 fw-bold">Read Our Story</a>
+                    <a href="#" class="btn btn-outline-dark px-4 py-2 fw-bold">Browse Catalog</a>
+                </div>
+
+                <div class="d-flex align-items-center gap-3">
+                    <div class="d-flex">
+                        <img src="images/20250611_082441.jpg" class="rounded-circle border border-white" width="40" height="40"
+                            style="object-fit: cover;">
+                        <img src="images/20250611_082441.jpg" class="rounded-circle border border-white ms-n2" width="40"
+                            height="40" style="object-fit: cover; margin-left: -10px;">
+                        <img src="images/20250611_082441.jpg" class="rounded-circle border border-white ms-n2" width="40"
+                            height="40" style="object-fit: cover; margin-left: -10px;">
+                    </div>
+                    <div>
+                        <div class="text-warning small">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="mb-0 small text-muted fw-bold">Trusted by 10k+ customers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="position-relative">
+                    <img src="images/about_hero.png" alt="Our Store Interior"
+                        class="img-fluid rounded-4 shadow-lg w-100" style="height: 500px; object-fit: cover;">
+                    <div
+                        class="position-absolute bottom-0 start-0 m-4 bg-white p-3 rounded-3 shadow-sm d-flex align-items-center gap-3">
+                        <div class="bg-success bg-opacity-10 p-2 rounded-circle text-success">
+                            <i class="fa-solid fa-leaf fs-4"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">100% Sustainable</h6>
+                            <small class="text-muted">Eco-friendly materials</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5 mb-5">
+        <div class="container py-5">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning bg-opacity-25 text-warning-emphasis mb-3 px-3 py-2 rounded-pill">OUR
+                        MISSION</span>
+                    <h2 class="display-6 fw-bold lh-base">"To create a shopping experience that values people and the
+                        planet above all else. We strive to provide ethically sourced goods that you can <span
+                            class="bg-warning bg-opacity-25 px-1">trust completely.</span>"</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5 pb-5">
+        <h2 class="fw-bold mb-5">Our Core Values</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="p-4 bg-light bg-opacity-50 rounded-4 h-100 border border-light">
+                    <div class="bg-white d-inline-block p-3 rounded-circle shadow-sm mb-3 text-primary">
+                        <i class="fa-regular fa-face-smile fs-4"></i>
+                    </div>
+                    <h4 class="fw-bold">Consumer First</h4>
+                    <p class="text-muted mb-0">We build everything around your needs. Your satisfaction is our top
+                        priority and guides every decision we make.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-light bg-opacity-50 rounded-4 h-100 border border-light">
+                    <div class="bg-white d-inline-block p-3 rounded-circle shadow-sm mb-3 text-primary">
+                        <i class="fa-solid fa-leaf fs-4"></i>
+                    </div>
+                    <h4 class="fw-bold">Ethically Sourced</h4>
+                    <p class="text-muted mb-0">Our products are made with care for the environment and the people who
+                        create them. Fair trade always.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-light bg-opacity-50 rounded-4 h-100 border border-light">
+                    <div class="bg-white d-inline-block p-3 rounded-circle shadow-sm mb-3 text-primary">
+                        <i class="fa-solid fa-hammer fs-4"></i>
+                    </div>
+                    <h4 class="fw-bold">Honest Craftsmanship</h4>
+                    <p class="text-muted mb-0">We value traditional skills and durable materials. Products built to last
+                        a lifetime, not just a season.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5 pb-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Journey</h2>
+            <p class="text-muted">From humble beginnings to where we are today.</p>
+        </div>
+
+        <div class="row align-items-center mb-5 gx-5">
+            <div class="col-md-6 text-md-end">
+                <span class="text-primary fw-bold">2018</span>
+                <h3 class="fw-bold">The Idea is Born</h3>
+                <p class="text-muted">It started with a sketch and a passion for better design. We wanted to fix the
+                    broken retail model.</p>
+            </div>
+            <div class="col-md-1 d-none d-md-flex justify-content-center position-relative">
+                <div class="bg-primary rounded-circle" style="width: 20px; height: 20px;"></div>
+                <div class="position-absolute bg-light" style="width: 2px; height: 100%; top: 20px; z-index: -1;"></div>
+            </div>
+            <div class="col-md-5">
+                <img src="images/journey_1.png" alt="Workshop Sketches" class="img-fluid timeline-img grayscale">
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5 gx-5 flex-row-reverse">
+            <div class="col-md-6 text-md-start">
+                <span class="text-primary fw-bold">2020</span>
+                <h3 class="fw-bold">First Storefront</h3>
+                <div class="text-muted">We opened our first physical location, bringing our digital community into the
+                    real world.</div>
+            </div>
+            <div class="col-md-1 d-none d-md-flex justify-content-center position-relative">
+                <div class="bg-white border border-4 border-primary rounded-circle" style="width: 20px; height: 20px;">
+                </div>
+                <div class="position-absolute bg-light" style="width: 2px; height: 150%; top: -50%; z-index: -1;"></div>
+            </div>
+            <div class="col-md-5">
+                <img src="images/journey_2.png" alt="Store Front" class="img-fluid timeline-img">
+            </div>
+        </div>
+
+        <div class="row align-items-center gx-5">
+            <div class="col-md-6 text-md-end">
+                <span class="text-primary fw-bold">2023</span>
+                <h3 class="fw-bold">Going Global</h3>
+                <p class="text-muted">With an expanded team and new warehouse, we started shipping worldwide to over 50
+                    countries.</p>
+            </div>
+            <div class="col-md-1 d-none d-md-flex justify-content-center position-relative">
+                <div class="bg-white border border-4 border-primary rounded-circle" style="width: 20px; height: 20px;">
+                </div>
+                <div class="position-absolute bg-light" style="width: 2px; height: 100%; top: -100%; z-index: -1;">
+                </div>
+            </div>
+            <div class="col-md-5">
+                <img src="images/journey_3.png" alt="Team Packing" class="img-fluid timeline-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5 pb-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Meet the Team</h2>
+            <p class="text-muted">The people behind the brand.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-6 col-lg-3">
+                <div class="card border-0 text-center group-hover">
+                    <div class="overflow-hidden rounded-4 mb-3">
+                        <img src="images/20250611_082441.jpg" class="img-fluid w-100 team-img" alt="Team Member">
+                    </div>
+                    <h5 class="fw-bold mb-1">Mohammed Mohey</h5>
+                    <p class="text-primary small fw-bold text-uppercase">Founder & CEO</p>
+                    <p class="small text-muted">Visionary leader pushing for sustainable change.</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="card border-0 text-center">
+                    <div class="overflow-hidden rounded-4 mb-3">
+                        <img src="images/20250611_082441.jpg" class="img-fluid w-100 team-img" alt="Team Member">
+                    </div>
+                    <h5 class="fw-bold mb-1">Mohammed Mohey</h5>
+                    <p class="text-primary small fw-bold text-uppercase">Head of Design</p>
+                    <p class="small text-muted">Obsessed with details and user experience.</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="card border-0 text-center">
+                    <div class="overflow-hidden rounded-4 mb-3">
+                        <img src="images/20250611_082441.jpg" class="img-fluid w-100 team-img" alt="Team Member">
+                    </div>
+                    <h5 class="fw-bold mb-1">Mohammed Mohey</h5>
+                    <p class="text-primary small fw-bold text-uppercase">Creative Director</p>
+                    <p class="small text-muted">Bringing our brand stories to life visually.</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="card border-0 text-center">
+                    <div class="overflow-hidden rounded-4 mb-3">
+                        <img src="images/20250611_082441.jpg" class="img-fluid w-100 team-img" alt="Team Member">
+                    </div>
+                    <h5 class="fw-bold mb-1">Mohammed Mohey</h5>
+                    <p class="text-primary small fw-bold text-uppercase">Operations Manager</p>
+                    <p class="small text-muted">Keeping the ship running smooth and efficient.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section py-5 text-center text-white">
+        <div class="container py-4">
+            <h2 class="display-5 fw-bold mb-3">Ready to experience the difference?</h2>
+            <p class="lead opacity-75 mb-4">Join our community today and start shopping better for the planet.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn btn-primary px-5 py-3 fw-bold">Browse Collection</a>
+                <a href="#" class="btn btn-outline-light px-5 py-3 fw-bold">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-top py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="#" class="d-flex align-items-center gap-2 text-dark text-decoration-none mb-3">
+                        <i class="fa-solid fa-basket-shopping text-primary fs-5"></i>
+                        <span class="fw-bold fs-5">MoheyStore</span>
+                    </a>
+                    <p class="text-secondary mb-4 small" style="max-width: 300px;">
+                        Your one-stop destination for fashion, accessories, and lifestyle products. Quality meets style.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-5 text-secondary icon-link-hover"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="fs-5 text-secondary icon-link-hover"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="fs-5 text-secondary icon-link-hover"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold mb-3">Shop</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#" class="text-secondary text-decoration-none">New Arrivals</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#" class="text-secondary text-decoration-none">Help Center</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#" class="text-secondary text-decoration-none">About Us</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row pt-4 mt-4 border-top">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-secondary small">&copy; 2026 MoheyStore Inc. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

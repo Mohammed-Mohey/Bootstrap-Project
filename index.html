@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohey Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 sticky-top border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-dark d-flex align-items-center gap-2" href="#">
+                <i class="fa-solid fa-basket-shopping text-primary"></i> Mohey Store
+            </a>
+            <button class="navbar-toggler" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto ms-lg-4 gap-lg-3">
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#">Contact Us</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="position-relative d-none d-lg-block">
+                        <input type="search" class="form-control bg-light border-0 search-input py-2 ps-3 pe-5"
+                            placeholder="Search for products...">
+                        <i
+                            class="fa-solid fa-magnifying-glass position-absolute text-secondary top-50 end-0 translate-middle-y me-3 small"></i>
+                    </div>
+
+                    <a href="cart.html" class="text-dark fs-5 position-relative icon-link">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cart-badge"
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
+                            style="font-size: 0.6rem; display: none;">0</span>
+
+                    </a>
+                    <a href="login.html"
+                        class="text-dark fs-5 bg-light rounded-circle p-2 d-flex align-items-center justify-content-center"
+                        style="width: 40px; height: 40px;"><i class="fa-regular fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <section class="hero-section d-flex align-items-center mb-5 shadow-sm">
+            <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+            <div class="position-relative z-2 text-white ps-5 col-lg-5">
+                <span class="badge bg-primary rounded-1 text-uppercase mb-3 px-3 py-2">New Collection</span>
+                <h1 class="display-3 fw-bolder lh-1 mb-3">Summer Styles<br>Have Arrived.</h1>
+                <p class="lead mb-4 opacity-75 fs-6">Discover the season's hottest trends. Lightweight fabrics, vibrant
+                    colors, and effortless silhouettes designed for the sun.</p>
+                <a href="#" class="btn btn-primary fw-semibold px-4 py-2">Shop Now <i
+                        class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </section>
+
+        <section class="mb-5 pb-2">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <i class="fa-solid fa-truck-fast text-primary fs-3 mb-2"></i>
+                        <h6 class="fw-bold mb-1">Free Shipping</h6>
+                        <p class="small text-muted mb-0">On all orders over $50</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <i class="fa-solid fa-shield-halved text-primary fs-3 mb-2"></i>
+                        <h6 class="fw-bold mb-1">Secure Payment</h6>
+                        <p class="small text-muted mb-0">100% secure checkout</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <i class="fa-solid fa-arrow-rotate-left text-primary fs-3 mb-2"></i>
+                        <h6 class="fw-bold mb-1">Easy Returns</h6>
+                        <p class="small text-muted mb-0">30 day return policy</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <i class="fa-solid fa-headset text-primary fs-3 mb-2"></i>
+                        <h6 class="fw-bold mb-1">24/7 Support</h6>
+                        <p class="small text-muted mb-0">We're here to help</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="text-center fw-bold mb-4">Shop by Category</h2>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card border-0 rounded-3 overflow-hidden category-card h-100 text-white shadow-sm">
+                        <img src="images/cat_men.png" alt="Men's Fashion" class="card-img">
+                        <div class="card-img-overlay category-overlay d-flex align-items-end p-4">
+                            <h3 class="h4 fw-bold mb-0">Men's Fashion</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 rounded-3 overflow-hidden category-card h-100 text-white shadow-sm">
+                        <img src="images/cat_women.png" alt="Women's Fashion" class="card-img">
+                        <div class="card-img-overlay category-overlay d-flex align-items-end p-4">
+                            <h3 class="h4 fw-bold mb-0">Women's Fashion</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 rounded-3 overflow-hidden category-card h-100 text-white shadow-sm">
+                        <img src="images/cat_accessories.png" alt="Accessories" class="card-img">
+                        <div class="card-img-overlay category-overlay d-flex align-items-end p-4">
+                            <h3 class="h4 fw-bold mb-0">Accessories</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold m-0">New Arrivals</h2>
+                <a href="#" class="text-decoration-none text-primary fw-semibold icon-link icon-link-hover">View All <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <img src="images/prod_shoe_red.png" alt="Classic Sport Runner" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Classic Sport Runner</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$129.00</span>
+                                <span class="text-secondary text-decoration-line-through small">$149.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="1"
+                                data-name="Classic Sport Runner" data-price="129.00"
+                                data-img="images/prod_shoe_red.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <span class="badge bg-primary position-absolute top-0 start-0 m-2">New</span>
+                            <img src="images/prod_backpack.png" alt="Urban Daypack" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Urban Daypack</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$89.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="2"
+                                data-name="Urban Daypack" data-price="89.00" data-img="images/prod_backpack.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <img src="images/prod_bag_brown.png" alt="Heritage Leather Satchel" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Heritage Leather Satchel</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$189.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="3"
+                                data-name="Heritage Leather Satchel" data-price="189.00"
+                                data-img="images/prod_bag_brown.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <span class="badge bg-black position-absolute top-0 start-0 m-2">Hot</span>
+                            <img src="images/prod_shoe_white.png" alt="Canvas Low-Tops" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Canvas Low-Tops</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$55.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="4"
+                                data-name="Canvas Low-Tops" data-price="55.00" data-img="images/prod_shoe_white.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-3">
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <img src="images/prod_shoe_red.png" alt="Classic Sport Runner" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Classic Sport Runner</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$129.00</span>
+                                <span class="text-secondary text-decoration-line-through small">$149.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="1"
+                                data-name="Classic Sport Runner" data-price="129.00"
+                                data-img="images/prod_shoe_red.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <span class="badge bg-primary position-absolute top-0 start-0 m-2">New</span>
+                            <img src="images/prod_backpack.png" alt="Urban Daypack" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Urban Daypack</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$89.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="2"
+                                data-name="Urban Daypack" data-price="89.00" data-img="images/prod_backpack.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <img src="images/prod_bag_brown.png" alt="Heritage Leather Satchel" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Heritage Leather Satchel</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$189.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="3"
+                                data-name="Heritage Leather Satchel" data-price="189.00"
+                                data-img="images/prod_bag_brown.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 border-0 bg-transparent">
+                        <div
+                            class="product-img-container rounded-3 d-flex align-items-center justify-content-center mb-3">
+                            <span class="badge bg-black position-absolute top-0 start-0 m-2">Hot</span>
+                            <img src="images/prod_shoe_white.png" alt="Canvas Low-Tops" class="product-img">
+                            <button
+                                class="btn btn-light rounded-circle shadow-sm position-absolute top-0 end-0 m-2 p-2 lh-1"><i
+                                    class="fa-regular fa-heart text-secondary"></i></button>
+                        </div>
+                        <div class="card-body p-0">
+                            <h5 class="card-title fs-6 fw-semibold mb-1">Canvas Low-Tops</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-primary fw-bold">$55.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2 btn-sm fw-semibold add-to-cart-btn" data-id="4"
+                                data-name="Canvas Low-Tops" data-price="55.00" data-img="images/prod_shoe_white.png">
+                                <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="newsletter-bg rounded-4 p-5 text-white position-relative overflow-hidden mb-5">
+            <i class="fa-solid fa-envelope-open-text newsletter-icon position-absolute"></i>
+            <div class="row align-items-center position-relative z-1">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h2 class="fw-bold mb-2">Join the Club & Get 20% Off</h2>
+                    <p class="mb-0 opacity-75">Sign up for our newsletter and receive an exclusive discount code for
+                        your first order.</p>
+                </div>
+                <div class="col-md-6">
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control form-control-transparent" placeholder="Enter your email"
+                            required>
+                        <button type="submit" class="btn btn-primary text-nowrap px-4">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="bg-white border-top mt-auto pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="#" class="d-flex align-items-center gap-2 text-dark text-decoration-none mb-3">
+                        <i class="fa-solid fa-basket-shopping text-primary fs-5"></i>
+                        <span class="fw-bold fs-5">Store</span>
+                    </a>
+                    <p class="text-secondary mb-4 small" style="max-width: 300px;">
+                        Your one-stop destination for fashion, accessories, and lifestyle products. Quality meets style.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-5 text-secondary icon-link-hover"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="fs-5 text-secondary icon-link-hover"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="fs-5 text-secondary icon-link-hover"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold mb-3">Shop</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">New Arrivals</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Best Sellers</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Men</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Women</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Help Center</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Order Status</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Returns</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Size Guide</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="about.html" class="text-secondary text-decoration-none hover-primary">About Us</a>
+                        </li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Careers</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Press</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Privacy Policy</a>
+                        </li>
+                        <li><a href="#" class="text-secondary text-decoration-none hover-primary">Terms of Service</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row pt-4 mt-4 border-top">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0 text-secondary small">&copy; 2026 Store Inc. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end text-secondary">
+                    <i class="fa-brands fa-cc-visa fs-4 me-2"></i>
+                    <i class="fa-brands fa-cc-mastercard fs-4 me-2"></i>
+                    <i class="fa-brands fa-cc-paypal fs-4"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
